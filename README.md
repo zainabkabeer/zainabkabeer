@@ -1,16 +1,16 @@
-## Hi there 👋
+### Zainab Kabeer
+**Computer Science Undergraduate**
 
-<!--
-**zainabkabeer/zainabkabeer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+#### Overview
+Computer Science student focused on software engineering fundamentals, algorithmic problem-solving, and building reliable, well-structured applications. Currently exploring diverse technical domains and developing practical projects across the software stack.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Current Focus
+- Developing end-to-end software projects with clean, maintainable architecture
+- Strengthening core competencies in data structures, databases, and system design
+- Open to technical collaborations, internships, and open-source contributions
+
+#### Contact
+- **GitHub:** [github.com/zainabkabeer](https://github.com/zainabkabeer)
+- **Email:** [zainab.kabeer.cs@gmail.com]
